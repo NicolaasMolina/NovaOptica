@@ -1,18 +1,52 @@
-## Getting Started
+# Optical Store Management
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+## 📖 Description
 
-## Folder Structure
+This is my first Java project using JDBC and MySQL. It is a CRUD application developed to manage customers in an optical store.
 
-The workspace contains two folders by default, where:
+The main goal of this project was to practice database connectivity, object-oriented programming, and CRUD operations using Java.
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+## 🚀 Technologies
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+- Java
+- JDBC
+- MySQL
+- Git
+- GitHub
+- Visual Studio Code
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+## ✨ Features
 
-## Dependency Management
+- Create new customers
+- Read customer information
+- Update customer data
+- Delete customers
+- Connect to a MySQL database using JDBC
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+## 📁 Project Structure
+
+```
+src/
+├── conexion
+├── dao
+├── modelo
+├── vista
+└── Main.java
+```
+
+## 🗄️ Database
+
+This project uses a MySQL database called **nova_optica** to store customer information.
+
+## 👨‍💻 Author
+
+**Nicolás Molina**
+
+Software Development Student
+
+## 🔮 Future Improvements
+
+- Develop a graphical user interface.
+- Improve the project architecture.
+- Add new modules for the optical store.
+- Implement web technologies using Servlets and JSP.
